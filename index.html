@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reaz's Sweet Corner | Toko Kue Online</title>
+    <style>
+        /* CSS Sederhana untuk Tampilan Bernuansa Biru */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f0f8ff;
+        }
+
+        header {
+            background-color: #0056b3;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 86, 179, 0.7), rgba(0, 86, 179, 0.7)), url('https://images.unsplash.com/photo-1578985543219-10d08f5833d4?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero button {
+            background-color: #ffcc00;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .produk-section {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .grid-produk {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card-produk {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card-produk:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card-produk img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .harga {
+            color: #0056b3;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .btn-beli {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #003d80;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Reaz's Sweet Corner</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#produk">Produk</a>
+            <a href="#">Kategori</a>
+            <a href="#">Keranjang</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Selamat Datang di Toko Online</h2>
+            <p>Temukan kebahagiaan dalam setiap gigitan kue kami.</p>
+            <button>Cek Katalog Terbaru</button>
+        </section>
+
+        <section id="produk" class="produk-section">
+            <h2 style="text-align: center; color: #0056b3;">Produk Unggulan</h2>
+            <div class="grid-produk">
+                <article class="card-produk">
+                    <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=500&q=80" alt="Cupcake Cokelat Biru">
+                    <h3>Blueberry Cupcake</h3>
+                    <p class="harga">Rp 25.000</p>
+                    <button class="btn-beli">Tambah ke Keranjang</button>
+                </article>
+
+                <article class="card-produk">
+                    <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=500&q=80" alt="Kue Tart Elegan">
+                    <h3>Ocean Velvet Cake</h3>
+                    <p class="harga">Rp 150.000</p>
+                    <button class="btn-beli">Tambah ke Keranjang</button>
+                </article>
+
+                <article class="card-produk">
+                    <img src="https://images.unsplash.com/photo-1559622214-f8a9850965bb?auto=format&fit=crop&w=500&q=80" alt="Donat Glazed Biru">
+                    <h3>Sky Glazed Donut</h3>
+                    <p class="harga">Rp 15.000</p>
+                    <button class="btn-beli">Tambah ke Keranjang</button>
+                </article>
+
+                <article class="card-produk">
+                    <img src="https://sl.bing.net/cLQ9V8CMRPw="Macaroon Biru">
+                    <h3>Blue Sapphire Macaroon</h3>
+                    <p class="harga">Rp 45.000</p>
+                    <button class="btn-beli">Tambah ke Keranjang</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Kontak: info@reazsweetcorner.com | WA: 0812-3456-7890</p>
+        <p>&copy; 2024 Reaz's Sweet Corner. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
